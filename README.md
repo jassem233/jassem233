@@ -1,8 +1,5 @@
 <img src="assets/flight.gif" width="100%" alt="Dragon over Moonfall Pass">
-<img src="assets/name.svg" width="100%" alt="Jas Masarate | Computer Science Student | Software Developer | Web Developer | UI/UX Enthusiast">
-
 <!-- dashboard -->
-
 <a href="https://github.com/jassem233"><img src="assets/profile.svg" width="100%" alt="jassem233 | CS student, Philippines | TypeScript, JavaScript, SQL, React, Next.js, PostgreSQL, Git, GitHub, pnpm"></a>
 
 <a href="https://github.com/jassem233?tab=repositories"><img src="assets/selected.svg" width="100%" alt="Selected repositories"></a>
