@@ -2,7 +2,7 @@ from pathlib import Path
 from html import escape
 import json, os, urllib.request, collections, datetime
 owner='jassem233'
-projects=[('BillWise','JavaScript','Public JavaScript repository'),('Greatings','HTML','HappyBday'),('AgriSynth','HTML','Farm management system'),('ai-drrm','TypeScript','Public TypeScript repository')]
+projects=[('BillWise','JavaScript','Public JavaScript repository'),('Greetings','HTML','HappyBday'),('AgriSynth','HTML','Farm management system'),('ai-drrm','TypeScript','Public TypeScript repository')]
 langs={'HTML':66,'TypeScript':23,'JavaScript':9,'CSS':2}
 stars,repos,followers,prs,current,best=0,5,0,0,1,1
 days={}
