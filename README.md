@@ -5,13 +5,13 @@
 
 <a href="https://github.com/jassem233?tab=repositories"><img src="assets/selected.svg" width="100%" alt="Selected repositories"></a>
 
-<a href="https://github.com/jassem233/BillWise"><img src="assets/BillWise.svg" width="49%" alt="BillWise | JavaScript | Public JavaScript repository"></a> <a href="https://github.com/jassem233/Greatings"><img src="assets/Greatings.svg" width="49%" alt="Greatings | HTML | HappyBday"></a>
+<a href="https://github.com/jassem233/BillWise"><img src="assets/BillWise.svg" width="49%" alt="BillWise | JavaScript | Public JavaScript repository"></a> <a href="https://github.com/jassem233/Greetings"><img src="assets/Greetings.svg" width="49%" alt="Greetings | HTML | HappyBday"></a>
 
 <a href="https://github.com/jassem233/AgriSynth"><img src="assets/AgriSynth.svg" width="49%" alt="AgriSynth | HTML | Farm management system"></a> <a href="https://github.com/jassem233/ai-drrm"><img src="assets/ai-drrm.svg" width="49%" alt="ai-drrm | TypeScript | Public TypeScript repository"></a>
 
 <a href="https://github.com/jassem233"><img src="assets/stats.svg" width="100%" alt="0 stars, 5 repositories, 0 followers, 0 PRs, streak 1 days, best 4 days. {&#x27;HTML&#x27;: 65, &#x27;TypeScript&#x27;: 22, &#x27;JavaScript&#x27;: 9}"></a>
 
-<a href="https://github.com/jassem233?tab=overview"><img src="assets/activity.svg" width="100%" alt="67 contributions this year"></a>
+<a href="https://github.com/jassem233?tab=overview"><img src="assets/activity.svg" width="100%" alt="68 contributions this year"></a>
 
 <!-- end -->
 
