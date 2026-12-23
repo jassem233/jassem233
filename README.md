@@ -9,7 +9,7 @@
 
 <a href="https://github.com/jassem233/AgriSynth"><img src="assets/AgriSynth.svg" width="49%" alt="AgriSynth | HTML | Farm management system"></a> <a href="https://github.com/jassem233/ai-drrm"><img src="assets/ai-drrm.svg" width="49%" alt="ai-drrm | TypeScript | Public TypeScript repository"></a>
 
-<a href="https://github.com/jassem233"><img src="assets/stats.svg" width="100%" alt="0 stars, 5 repositories, 0 followers, 0 PRs, streak 1 days, best 4 days. {&#x27;HTML&#x27;: 65, &#x27;TypeScript&#x27;: 22, &#x27;JavaScript&#x27;: 9}"></a>
+<a href="https://github.com/jassem233"><img src="assets/stats.svg" width="100%" alt="0 stars, 5 repositories, 0 followers, 0 PRs, streak 0 days, best 4 days. {&#x27;HTML&#x27;: 65, &#x27;TypeScript&#x27;: 22, &#x27;JavaScript&#x27;: 9}"></a>
 
 <a href="https://github.com/jassem233?tab=overview"><img src="assets/activity.svg" width="100%" alt="68 contributions this year"></a>
 
